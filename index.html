@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SensualShop - Inicio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Sensual<span>Shop</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mision.html">Misión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="vision.html">Visión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ubicacion.html">Ubicación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link cart" href="carrito.html">
+                            <i class="fas fa-shopping-cart"></i> Carrito
+                            <span id="cart-count" class="badge bg-danger rounded-pill">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+    <div id="heroCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+        <div class="carousel-inner h-100">
+            <!-- First Slide -->
+            <div class="carousel-item active h-100">
+                <div class="hero-slide" style="background-image: url('img/hero-1.jpg');"></div>
+                <div class="d-flex align-items-center justify-content-center h-100 position-relative">
+                    <div class="container text-center text-white">
+                        <h1 class="display-4 fw-bold">Bienvenido a SensualShop</h1>
+                        <p class="lead">Tu destino para productos de intimidad y placer de la más alta calidad</p>
+                        <a href="productos.html" class="btn btn-primary btn-lg mt-3">Explorar Productos</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Second Slide -->
+            <div class="carousel-item h-100">
+                <div class="hero-slide" style="background-image: url('img/hero-3.jpg');"></div>
+                <div class="d-flex align-items-center justify-content-center h-100 position-relative">
+                    <div class="container text-center text-white">
+                        <h1 class="display-4 fw-bold">Descubre la mejor selección</h1>
+                        <p class="lead">Productos exclusivos para tu placer y bienestar</p>
+                        <a href="productos.html" class="btn btn-primary btn-lg mt-3">Ver Catálogo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+</header>
+
+    <!-- Featured Categories -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Categorías Destacadas</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="img/lenceria1.jpg" alt="Lencería" class="img-fluid">
+                        </div>
+                        <div class="category-content">
+                            <h3>Lencería</h3>
+                            <a href="productos.html#lenceria" class="btn btn-outline-light">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="img/juguete7.jpg" alt="Juguetes" class="img-fluid">
+                        </div>
+                        <div class="category-content">
+                            <h3>Juguetes</h3>
+                            <a href="productos.html#juguetes" class="btn btn-outline-light">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="img/locion3.jpg" alt="Cuidado Personal" class="img-fluid">
+                        </div>
+                        <div class="category-content">
+                            <h3>Cuidado Personal</h3>
+                            <a href="productos.html#cuidado" class="btn btn-outline-light">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Productos Destacados</h2>
+            <div class="row g-4" id="featured-products">
+                <!-- Los productos se cargarán dinámicamente con JavaScript -->
+            </div>
+            <div class="text-center mt-5">
+                <a href="productos.html" class="btn btn-outline-primary btn-lg">Ver Todos los Productos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2>Sobre Nosotros</h2>
+                    <p class="lead">SensualShop es tu tienda de confianza para productos de bienestar íntimo.</p>
+                    <p>Ofrecemos productos de la más alta calidad, seleccionados cuidadosamente para garantizar tu satisfacción y seguridad. Nuestro compromiso es brindarte una experiencia de compra discreta, profesional y placentera.</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="me-3 text-primary">
+                                    <i class="fas fa-check-circle fa-2x"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">Productos de Calidad</h5>
+                                    <p class="mb-0 text-muted">Marcas reconocidas</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="me-3 text-primary">
+                                    <i class="fas fa-shipping-fast fa-2x"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">Envío Discreto</h5>
+                                    <p class="mb-0 text-muted">Empaquetado neutral</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <div class="me-3 text-primary">
+                                    <i class="fas fa-lock fa-2x"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">Pago Seguro</h5>
+                                    <p class="mb-0 text-muted">Protegemos tus datos</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <div class="me-3 text-primary">
+                                    <i class="fas fa-headset fa-2x"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">Soporte 24/7</h5>
+                                    <p class="mb-0 text-muted">Estamos para ayudarte</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <a href="mision.html" class="btn btn-primary me-2">Nuestra Misión</a>
+                        <a href="contactos.html" class="btn btn-outline-primary">Contáctanos</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-img">
+                        <img src="img/juguete2.jpg" alt="Sobre Nosotros" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Lo que dicen nuestros clientes</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Excelente servicio y productos de alta calidad. El envío fue rápido y discreto. ¡Totalmente recomendado!"</p>
+                        <div class="testimonial-author">
+                            <h5>Ana M.</h5>
+                            <p class="text-muted">Cliente frecuente</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"Me encanta la variedad de productos que ofrecen. La atención al cliente es excelente y muy profesional."</p>
+                        <div class="testimonial-author">
+                            <h5>Carlos R.</h5>
+                            <p class="text-muted">Cliente desde 2022</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Buena relación calidad-precio. Los productos llegaron en perfecto estado y el empaque era muy discreto."</p>
+                        <div class="testimonial-author">
+                            <h5>Laura G.</h5>
+                            <p class="text-muted">Primera compra</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">¡Suscríbete a nuestro boletín!</h2>
+                    <p class="lead mb-4">Recibe ofertas exclusivas, descuentos y consejos para mejorar tu vida íntima.</p>
+                    <form class="row g-3 justify-content-center">
+                        <div class="col-md-8">
+                            <input type="email" class="form-control form-control-lg" placeholder="Tu correo electrónico" required>
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn btn-light btn-lg w-100">Suscribirse</button>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="privacyPolicy" required>
+                                <label class="form-check-label small" for="privacyPolicy">
+                                    Acepto la <a href="#" class="text-white">Política de Privacidad</a> y los <a href="#" class="text-white">Términos de Uso</a>
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+<!-- </body>
+</html> -->
+    
+
+
+
+
+
+<div class="container my-5">
+    <h1>Nuestra Ubicación</h1>
+    <p>Visítanos en nuestra tienda física:</p>
+    <!-- Espacio para imagen estante con productos en tienda -->
+    <!-- <img src="img/estante_tienda.jpg" alt="Estante con productos en tienda" class="img-fluid mb-4" /> -->
+
+    <!-- Google Maps embed -->
+    <div class="ratio ratio-16x9 shadow rounded">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.419415484681!3d37.774929779759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064c6b3a0b%3A0x4a501367f076adff!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1633024800000!5m2!1sen!2sus" width="600" height="450" loading="lazy" title="Ubicación SensualShop" style="border:0;"></iframe>
+    </div>
+</div>
+
+
+
+
+
+<div class="container my-5">
+    <h1>Contáctanos</h1>
+    <!-- Espacio para imagen brillo labial fucsia o splash corporal -->
+    <!-- <img src="img/brillo_labial.jpg" alt="Brillo labial sensual" class="img-fluid my-4" /> -->
+
+    <form>
+        <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre completo</label>
+            <input type="text" class="form-control" id="nombre" required />
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="email" required />
+        </div>
+        <div class="mb-3">
+            <label for="mensaje" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+</div>
+
+<!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase mb-4">SensualShop</h5>
+                    <p>Tu tienda de confianza para productos de bienestar íntimo. Ofrecemos calidad, discreción y asesoramiento profesional.</p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase mb-4">Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white">Inicio</a></li>
+                        <li class="mb-2"><a href="productos.html" class="text-white">Productos</a></li>
+                        <li class="mb-2"><a href="mision.html" class="text-white">Misión</a></li>
+                        <li class="mb-2"><a href="vision.html" class="text-white">Visión</a></li>
+                        <li class="mb-2"><a href="ubicacion.html" class="text-white">Ubicación</a></li>
+                        <li><a href="contactos.html" class="text-white">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase mb-4">Categorías</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="productos.html#lenceria" class="text-white">Lencería</a></li>
+                        <li class="mb-2"><a href="productos.html#juguetes" class="text-white">Juguetes Eróticos</a></li>
+                        <li class="mb-2"><a href="productos.html#lubricantes" class="text-white">Lubricantes</a></li>
+                        <li class="mb-2"><a href="productos.html#cuidado" class="text-white">Cuidado Personal</a></li>
+                        <li><a href="productos.html#accesorios" class="text-white">Accesorios</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6
+                ">
+                    <h5 class="text-uppercase mb-4">Contacto</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <i class="fas fa-map-marker-alt me-2"></i> Av. Principal 123, Ciudad
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-phone me-2"></i> +1 234 567 890
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-envelope me-2"></i> info@sensualshop.com
+                        </li>
+                        <li>
+                            <i class="fas fa-clock me-2"></i> Lun-Vie: 9:00 - 18:00
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 SensualShop. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item">
+                            <a href="#" class="text-white">Términos y Condiciones</a>
+                        </li>
+                        <li class="list-inline-item">
+                            <span class="mx-2">|</span>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#" class="text-white">Política de Privacidad</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
